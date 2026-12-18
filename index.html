@@ -31,7 +31,7 @@
       --text-main: #1e293b;
     }
 
-    * {
+- {
       box-sizing: border-box;
       -webkit-tap-highlight-color: transparent;
     }
@@ -544,6 +544,7 @@
               Lớp 6A1
             </span>
           </div>
+          <div class="text-[11px] font-extrabold text-pink-600/90 leading-tight mt-0.5">✨ Miss.ThanhKiana</div>
           <div class="text-xs font-bold text-slate-500 flex items-center gap-2 mt-0.5">
             <span>Đã mở: <strong id="opened-counter" class="text-indigo-700">0 / 18</strong></span>
             <span>•</span>
@@ -603,6 +604,7 @@
           🔄 Chơi lại từ đầu
         </button>
       </div>
+      <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-extrabold text-pink-600/90">✨ Miss.ThanhKiana</div>
     </div>
   </main>
 
@@ -815,6 +817,7 @@
             </button>
           </div>
         </div>
+        <div class="mt-4 pt-3 border-t border-slate-100 text-center text-xs font-extrabold text-pink-600/90">✨ Miss.ThanhKiana</div>
       </div>
     </div>
   </div>
@@ -834,10 +837,10 @@
       <!-- Thanh 2 Tab -->
       <div class="flex border-b-2 border-slate-200 bg-slate-50 px-5 pt-3 gap-2 shrink-0">
         <button id="tab-btn-students" onclick="switchTeacherTab('students')" class="px-5 py-2.5 rounded-t-2xl font-black text-sm md:text-base border-2 border-b-0 border-indigo-500 bg-white text-indigo-700 cursor-pointer">
-          1. Học sinh & Ảnh
+1. Học sinh & Ảnh
         </button>
         <button id="tab-btn-questions" onclick="switchTeacherTab('questions')" class="px-5 py-2.5 rounded-t-2xl font-black text-sm md:text-base border-2 border-b-0 border-transparent bg-slate-200/70 text-slate-600 hover:bg-slate-200 cursor-pointer">
-          2. Câu hỏi & Đồng hồ
+2. Câu hỏi & Đồng hồ
         </button>
       </div>
 
@@ -1045,7 +1048,7 @@
 
   <script>
     /* =========================================================================
-       1. KHỐI DỮ LIỆU MẶC ĐỊNH DUY NHẤT (ĐƯỢC THAY THẾ KHI XUẤT FILE HTML RIÊNG)
+1. KHỐI DỮ LIỆU MẶC ĐỊNH DUY NHẤT (ĐƯỢC THAY THẾ KHI XUẤT FILE HTML RIÊNG)
        ========================================================================= */
     /*__APP_DATA_START__*/
     const DEFAULT_APP_DATA = {
@@ -1199,7 +1202,7 @@
     /*__APP_DATA_END__*/
 
     /* =========================================================================
-       2. TRẠNG THÁI ỨNG DỤNG & BẢNG MÀU HỘP QUÀ 3D HỌA TIẾT / AVATAR SVG
+2. TRẠNG THÁI ỨNG DỤNG & BẢNG MÀU HỘP QUÀ 3D HỌA TIẾT / AVATAR SVG
        ========================================================================= */
     const BOX_PALETTES = [
       { base: "#38bdf8", accent: "#7dd3fc", ribbon: "#fb923c", ribbonDark: "#ea580c", pattern: "vstripes" }, // 1. Xanh dương sọc dọc + nơ cam
@@ -1245,11 +1248,11 @@
     let pendingPhotoStudentIdx = -1;
 
     /* =========================================================================
-       3. HỆ THỐNG ĐỒ HỌA SVG: HỘP QUÀ 3D ISOMETRIC & ẢNH ĐẠI DIỆN HOẠT HÌNH
+3. HỆ THỐNG ĐỒ HỌA SVG: HỘP QUÀ 3D ISOMETRIC & ẢNH ĐẠI DIỆN HOẠT HÌNH
        ========================================================================= */
 
     /**
-     * Tạo chuỗi SVG cho hộp quà 3D Isometric sắc nét có họa tiết, nắp nổi, nơ và số thứ tự
+- Tạo chuỗi SVG cho hộp quà 3D Isometric sắc nét có họa tiết, nắp nổi, nơ và số thứ tự
      */
     function create3DGiftSvg(boxNum, palette, uid) {
       const pId = `pat_${uid}`;
@@ -1358,7 +1361,7 @@
     }
 
     /**
-     * Vẽ ảnh đại diện hoạt hình dễ thương bằng SVG tích hợp sẵn (phù hợp cả Mầm non)
+- Vẽ ảnh đại diện hoạt hình dễ thương bằng SVG tích hợp sẵn (phù hợp cả Mầm non)
      */
     function generateCuteSvgAvatar(idx, name) {
       const bgColors = ["#cffafe", "#fef3c7", "#fce7f3", "#dcfce7", "#e0e7ff", "#ffedd5", "#f3e8ff", "#fae8ff"];
@@ -1444,7 +1447,7 @@
     }
 
     /**
-     * Trả về HTML hiển thị ảnh chân dung (ảnh tải lên hoặc SVG hoạt hình mặc định)
+- Trả về HTML hiển thị ảnh chân dung (ảnh tải lên hoặc SVG hoạt hình mặc định)
      */
     function getStudentAvatarMarkup(student, fallbackIdx) {
       if (student && student.photo) {
@@ -1454,7 +1457,7 @@
     }
 
     /* =========================================================================
-       4. HỆ THỐNG ÂM THANH WEB AUDIO API (NGOẠI TUYẾN 100%)
+4. HỆ THỐNG ÂM THANH WEB AUDIO API (NGOẠI TUYẾN 100%)
        ========================================================================= */
     function ensureAudioCtx() {
       if (!audioCtx) {
@@ -1597,7 +1600,7 @@
     }
 
     /* =========================================================================
-       5. PHÁO GIẤY (CONFETTI CANVAS)
+5. PHÁO GIẤY (CONFETTI CANVAS)
        ========================================================================= */
     const confettiCanvas = document.getElementById("confetti-canvas");
     const confettiCtx = confettiCanvas.getContext("2d");
@@ -1656,7 +1659,7 @@
     }
 
     /* =========================================================================
-       6. LƯU TRỮ & NẠP DỮ LIỆU (CHỐNG MẤT DỮ LIỆU KHI MỞ LẠI)
+6. LƯU TRỮ & NẠP DỮ LIỆU (CHỐNG MẤT DỮ LIỆU KHI MỞ LẠI)
        ========================================================================= */
     function deepClone(obj) {
       return JSON.parse(JSON.stringify(obj));
@@ -1711,7 +1714,7 @@
     }
 
     /* =========================================================================
-       7. HIỂN THỊ GIAO DIỆN CHÍNH & LƯỚI HỘP QUÀ 3D
+7. HIỂN THỊ GIAO DIỆN CHÍNH & LƯỚI HỘP QUÀ 3D
        ========================================================================= */
     function renderAll() {
       // Cập nhật tên lớp, bộ đếm và chế độ chơi
@@ -1793,7 +1796,7 @@
     }
 
     /* =========================================================================
-       8. CƠ CHẾ CHẠY ÁNH SÁNG LẦN LƯỢT & MỞ HỘP QUÀ
+8. CƠ CHẾ CHẠY ÁNH SÁNG LẦN LƯỢT & MỞ HỘP QUÀ
        ========================================================================= */
     function onGiftCardClick(idx) {
       if (isSpinning) return;
@@ -1870,7 +1873,7 @@
     }
 
     /**
-     * Lấy 1 câu hỏi chưa xuất hiện trong lượt hiện tại
+- Lấy 1 câu hỏi chưa xuất hiện trong lượt hiện tại
      */
     function pickUniqueQuestion(type) {
       const pool = type === "mcq" ? appData.mcqQuestions : appData.essayQuestions;
@@ -2140,7 +2143,7 @@
     }
 
     /* =========================================================================
-       9. ĐỒNG HỒ ĐẾM NGƯỢC LINH HOẠT
+9. ĐỒNG HỒ ĐẾM NGƯỢC LINH HOẠT
        ========================================================================= */
     function startCountdownTimer(seconds) {
       stopCountdownTimer();
@@ -2211,7 +2214,7 @@
     }
 
     /* =========================================================================
-       10. BẢNG TỔNG KẾT & XUẤT KẾT QUẢ EXCEL
+10. BẢNG TỔNG KẾT & XUẤT KẾT QUẢ EXCEL
        ========================================================================= */
     function openSummaryModal() {
       const tbody = document.getElementById("summary-tbody");
@@ -2301,7 +2304,7 @@
     }
 
     /* =========================================================================
-       11. CHẾ ĐỘ GIÁO VIÊN: QUẢN LÝ LỚP, ẢNH NÉN 250x250 & CÂU HỎI
+11. CHẾ ĐỘ GIÁO VIÊN: QUẢN LÝ LỚP, ẢNH NÉN 250x250 & CÂU HỎI
        ========================================================================= */
     function openTeacherModal() {
       if (isSpinning) return;
@@ -2398,7 +2401,7 @@
     }
 
     /**
-     * Cắt vuông (crop giữa) và nén ảnh tối đa 250x250px (JPEG chất lượng 0.7) bằng Canvas
+- Cắt vuông (crop giữa) và nén ảnh tối đa 250x250px (JPEG chất lượng 0.7) bằng Canvas
      */
     function compressAndCropImage(file, maxSize = 250, quality = 0.7) {
       return new Promise((resolve, reject) => {
@@ -2889,8 +2892,8 @@
     }
 
     /**
-     * Xuất file HTML hoàn chỉnh đã nhúng cứng dữ liệu lớp học, ảnh nén và câu hỏi vào mã nguồn
-     * kèm storageKey mới theo thời gian xuất để không bao giờ bị xung đột bộ nhớ cũ.
+- Xuất file HTML hoàn chỉnh đã nhúng cứng dữ liệu lớp học, ảnh nén và câu hỏi vào mã nguồn
+- kèm storageKey mới theo thời gian xuất để không bao giờ bị xung đột bộ nhớ cũ.
      */
     function exportCustomHtmlFile() {
       syncDraftCommonFields();
@@ -2927,7 +2930,7 @@
     }
 
     /* =========================================================================
-       12. TIỆN ÍCH CHUNG (MODAL, TOAST, FULLSCREEN, PHÍM TẮT)
+12. TIỆN ÍCH CHUNG (MODAL, TOAST, FULLSCREEN, PHÍM TẮT)
        ========================================================================= */
     function closeModal(id) {
       const el = document.getElementById(id);
@@ -3022,7 +3025,7 @@
     }
 
     /* =========================================================================
-       13. KHỞI CHẠY ỨNG DỤNG & PHÍM TẮT BÚT TRÌNH CHIẾU (SPACE / ENTER)
+13. KHỞI CHẠY ỨNG DỤNG & PHÍM TẮT BÚT TRÌNH CHIẾU (SPACE / ENTER)
        ========================================================================= */
     document.addEventListener("DOMContentLoaded", () => {
       // Chụp lại mã nguồn HTML nguyên bản TRƯỚC khi render động để dùng cho nút "Tải file HTML của lớp tôi"
